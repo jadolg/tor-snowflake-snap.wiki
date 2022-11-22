@@ -1,1 +1,3 @@
-Welcome to the tor-snowflake-snap wiki!
+# Installation
+
+`snap install tor-snowflake`
